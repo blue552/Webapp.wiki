@@ -1,7 +1,7 @@
 # week coursera review
-## Php
+## Giới thiệu về Php
 ## Biến
-* Sử dụng $ trước tên biến : ví dụ $i
+* Sử dụng $ trước tên biến : ví dụ $i;```
 ## hàm
 * Sử dụng function ten_ham($bien){}
 ## Kiểu dữ liệu
