@@ -11,5 +11,8 @@
 * Array
 * Object
 
-
+## Vòng lặp
+for($i=0;$i<n;$i++){};
+## Cấu trúc rẽ nhánh
+if() else {}
 
