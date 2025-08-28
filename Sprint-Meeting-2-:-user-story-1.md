@@ -31,7 +31,7 @@ $age = 20;
 ```
 * Kiểu dữ liệu cơ bản : String, interger, float, boolean, array, object, null.
 * Toán tử : 
-* *   Số học + - * / %
-* *   Gán = += *= /=
-* *   So sánh == != <= >= < >
-* *   logic %% || !
+*    Số học + - * / %
+*    Gán = += *= /=
+*    So sánh == != <= >= < >
+*    logic %% || !
