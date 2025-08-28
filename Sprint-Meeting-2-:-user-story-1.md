@@ -9,4 +9,4 @@
 * code trong php đều nằm trong thẻ <?php
 ```<?php
 // Code PHP viết trong đây
-?>```
+?> ```
