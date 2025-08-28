@@ -66,3 +66,9 @@ foreach ($fruits as $fruit) {
 }
 
 ```
+* Cú pháp hàm
+```
+function sayHello($name) {
+    return "Xin chào, $name!";
+}
+```
