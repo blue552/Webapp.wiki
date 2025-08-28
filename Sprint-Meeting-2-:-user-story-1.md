@@ -23,5 +23,6 @@ echo "";
 */
 * Biến
 Bắt đầu bằng ký tự $, không cần khai báo kiểu 
-```$name = "Bao";
+```
+$name = "Bao";
 $age = 20;
