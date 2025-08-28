@@ -21,6 +21,7 @@ echo "";
 /*
   Chú thích nhiều dòng
 */
+```
 * Biến
 Bắt đầu bằng ký tự $, không cần khai báo kiểu 
 ```
