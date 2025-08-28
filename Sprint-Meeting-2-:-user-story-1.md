@@ -16,8 +16,9 @@ ví dụ
 * Cú pháp in ra màn hình 
 ```
 echo "";
-* Cú pháp chú thích 
+
 ```
+* Cú pháp chú thích 
 // Đây là cách chú thích 1 dòng
 /*
   Chú thích nhiều dòng
