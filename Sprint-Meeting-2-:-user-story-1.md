@@ -6,18 +6,22 @@
 
 * Tạo API, hệ thống backend.
 2. Php Cơ bản
-* code trong php đều nằm trong thẻ <?php kết thúc là ?>
+* Code trong php đều nằm trong thẻ <?php kết thúc là ?>
 ví dụ
 ```
 <?php
 // Code PHP viết trong đây
 ?> 
-* cú pháp in ra màn hình 
+* Cú pháp in ra màn hình 
 ```
 echo "";
-* cú pháp chú thích 
+* Cú pháp chú thích 
 ```
 // Đây là cách chú thích 1 dòng
 /*
   Chú thích nhiều dòng
 */
+* Biến
+Bắt đầu bằng ký tự $, không cần khai báo kiểu 
+```$name = "Bao";
+$age = 20;
