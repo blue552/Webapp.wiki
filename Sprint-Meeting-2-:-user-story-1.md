@@ -12,6 +12,7 @@ ví dụ
 <?php
 // Code PHP viết trong đây
 ?> 
+```
 * Cú pháp in ra màn hình 
 ```
 echo "";
