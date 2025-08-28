@@ -35,3 +35,34 @@ $age = 20;
    - Gán = += *= /=
    - So sánh == != <= >= < >
    - logic %% || !
+* Cấu trúc điều kiện ( if-else)
+```
+if ($age >= 18) {
+    echo "Người lớn";
+} else {
+    echo "Trẻ em";
+}
+```
+* Vòng lặp 
+- Dùng for
+```
+for ($i = 0; $i < 5; $i++) {
+    echo $i;
+}
+```
+- Dùng while
+```
+$i = 0;
+while ($i < 5){
+      echo $i;
+      $i++;
+}
+```
+- Dùng foreach( dùng cho mảng)
+```
+$fruits = ["Táo", "Cam", "Chuối"];
+foreach ($fruits as $fruit) {
+    echo $fruit;
+}
+
+```
