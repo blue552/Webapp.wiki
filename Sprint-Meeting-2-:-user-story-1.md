@@ -29,3 +29,4 @@ Bắt đầu bằng ký tự $, không cần khai báo kiểu
 ```
 $name = "Bao";
 $age = 20;
+```
