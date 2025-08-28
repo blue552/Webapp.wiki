@@ -7,6 +7,7 @@
 * Tạo API, hệ thống backend.
 2. Php Cơ bản
 * code trong php đều nằm trong thẻ <?php
-```<?php
+```
+<?php
 // Code PHP viết trong đây
 ?> 
