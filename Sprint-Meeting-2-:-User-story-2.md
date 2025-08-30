@@ -73,11 +73,12 @@ public function down() {
 ```
 php artisan make:model course
 ```
+ví dụ : 
+```
 class Course extends Model
 {
     use HasFactory;
     protected $table = 'course'; // bảng thật trong DB
 }
-
-
+```
 
