@@ -67,3 +67,17 @@ public function down() {
     Schema::dropIfExists('users');
 }
 ```
+## Models & Eloquent ORM
+* Chức năng: Đại diện cho bảng trong CSDL, cung cấp phương thức tương tác với dữ liệu.
+* Tạo Model:
+```
+php artisan make:model course
+```
+class Course extends Model
+{
+    use HasFactory;
+    protected $table = 'course'; // bảng thật trong DB
+}
+
+
+
