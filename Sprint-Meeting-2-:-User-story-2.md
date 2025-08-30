@@ -31,4 +31,17 @@ public function index() {
 }
 ```
 ## Views
+* Chức năng: Hiển thị giao diện cho người dùng, sử dụng Blade template.
+
+* Vị trí: Thư mục resources/views.
+ví dụ :
+```
+<h1>{{ $title }}</h1>
+```
 ## Database Migration
+* Chức năng: Quản lý cấu trúc CSDL bằng mã nguồn.
+* Tạo Migration:
+```
+php artisan make:migration create_users_table
+```
+* Chạy Migration:
