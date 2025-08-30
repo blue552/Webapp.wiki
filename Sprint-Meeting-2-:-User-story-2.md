@@ -1,8 +1,7 @@
 # Tạo myWeb sử dụng laravel framework (sử dụng compose) :  
 ###  tạo một project laravel: 
-*  composer project --prefer-dist laravel/laravel myWeb
-### Khởi chạy migrate :
-* php artisan migrate
+```  composer project --prefer-dist laravel/laravel myWeb
+```
 ### Chạy Project :
 ``` 
 php artisan serve
