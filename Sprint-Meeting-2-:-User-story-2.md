@@ -9,3 +9,26 @@ php artisan serve
 ```
 giao diện web sau khi server được tạo :
 <img width="1920" height="1031" alt="image" src="https://github.com/user-attachments/assets/dbfd19ba-43ed-4b0a-a339-a2bb707891bb" />
+# MVC
+## Routing
+* Chức năng: Định tuyến yêu cầu HTTP đến Controller.
+
+* Khai báo: Trong file routes/web.php (cho web) hoặc routes/api.php (cho API).
+```
+Route::get('/home', [HomeController::class, 'index']);
+```
+## Controllers
+* Chức năng: Xử lý logic nghiệp vụ, nhận dữ liệu từ Model và trả về View hoặc JSON.
+* Tạo Controller:
+```
+php artisan make:controller HomeController
+
+```
+ví dụ phương thức của Controller
+```
+public function index() {
+    return view('home');
+}
+```
+## Views
+## Database Migration
