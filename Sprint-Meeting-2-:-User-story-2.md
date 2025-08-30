@@ -45,3 +45,25 @@ ví dụ :
 php artisan make:migration create_users_table
 ```
 * Chạy Migration:
+```
+php artisan migrate
+```
+* Trong Migration có 2 phương thức chính là up() và down()
+- up() : Chức năng: Xác định các thay đổi áp dụng vào CSDL (thường là tạo bảng, thêm cột, chỉnh sửa cấu trúc).
+ví dụ
+```
+public function up() {
+    Schema::create('users', function (Blueprint $table) {
+        $table->id();
+        $table->string('name');
+        $table->timestamps();
+    });
+}
+```
+- down() : Chức năng: Xác định cách quay lại (undo) thay đổi trong up() (thường là xóa bảng hoặc hoàn tác thao tác).
+ví dụ: 
+```
+public function down() {
+    Schema::dropIfExists('users');
+}
+```
