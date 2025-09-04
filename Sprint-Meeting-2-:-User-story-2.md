@@ -82,3 +82,28 @@ class Course extends Model
 }
 ```
 
+## Phần mềm trung gian (Middleware)
+* Chức năng: Lọc các request HTTP trước khi tới Controller (ví dụ: kiểm tra đăng nhập, quyền truy cập, headers...).
+* Cách tạo middleware :
+```
+php artisan make:middleware CheckHeaders
+```
+* vi du trong handle() : 
+```
+public function handle(Request $request, Closure $next)
+{
+    Log::debug("CheckHeaders middleware");
+    $ua = $request->header('user-agent');
+    if(str_contains($ua,'Mozilla')){
+        return redirect('unauth');
+    }
+    return $next($request);
+}
+
+```
+* Đăng kí middleware:
+- Toàn cục (Global): Phiên bản Laravel mới được cấu hình HTTP/console trong bootstrap/app.php
+- Theo route : 
+```
+Route::get('/profile', [UserController::class, 'show'])->middleware('check.headers');
+```
