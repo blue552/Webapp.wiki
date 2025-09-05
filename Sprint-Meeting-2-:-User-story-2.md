@@ -108,3 +108,36 @@ public function handle(Request $request, Closure $next)
 Route::get('/profile', [UserController::class, 'show'])->middleware('check.headers');
 ```
 # Xác thực ( Authencation)
+Authentication với Laravel/UI
+* Chức năng: Tạo nhanh hệ thống đăng nhập, đăng ký, reset mật khẩu bằng Blade + Bootstrap.
+- Bước 1: Cài đặt laravel/UI
+```
+composer require laravel/ui
+```
+- Bước 2: Sinh scaffolding Auth
+```
+php artisan ui bootstrap --auth
+```
+- Bước 3: Cài đặt
+```
+npm install
+npm run dev
+```
+- Bước 4: Migration database
+```
+php artisan migrate
+```
+- Bước 5: Sử dụng Middleware auth 
+Ví dụ: Chỉ user đăng nhập mới vào được home
+```
+Auth::routes();
+
+Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name('home');
+```
+Bước 6: Layout sẵn có
+
+File resources/views/layouts/app.blade.php sẽ có menu login/logout được Laravel/UI sinh ra sẵn, bạn chỉ cần chỉnh lại giao diện theo nhu cầu.
+
+
+
+
