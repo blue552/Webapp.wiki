@@ -107,3 +107,4 @@ public function handle(Request $request, Closure $next)
 ```
 Route::get('/profile', [UserController::class, 'show'])->middleware('check.headers');
 ```
+# Xác thực ( Authencation)
