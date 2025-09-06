@@ -138,6 +138,48 @@ Bước 6: Layout sẵn có
 
 File resources/views/layouts/app.blade.php sẽ có menu login/logout được Laravel/UI sinh ra sẵn, bạn chỉ cần chỉnh lại giao diện theo nhu cầu.
 
+# Hệ thống tạo mẫu Blade:
+* Khái niệm : Blade là công cụ tạo mẫu của Laravel và nó đóng một vai trò quan trọng trong việc tạo các chế độ xem động và dựa trên dữ liệu cho ứng dụng web của bạn.
+* Cú pháp cơ bản:
+```
+<h1>Xin chào, {{ $name }}</h1>   <!-- In biến -->
+<p>{{ strtoupper($title) }}</p> <!-- Gọi hàm PHP -->
+```
+* Cấu trúc điều hiển :
+```
+@if($user)
+       <p> Xin chao {{ $user->name}} </p>
+@else
+       <p> Ban chua dang nhap <p>
+@endif
+```
+* Mở rộng layout : File layout resources/views/layouts/app.blade.php
+```
+<html>
+  <head>
+    <title>@yield('title')</title>
+  </head>
+  <body>
+    <header>Menu</header>
+    <div>
+       @yield('content')
+    </div>
+  </body>
+</html>
+```
+- View phụ : 
+```
+@include('partials.header')
+@include('partials.footer')
+```
+- View con resources/views/home.blade.php
+```
+@extends('layouts.app')
 
+@section('title', 'Trang chủ')
 
+@section('content')
+   <h1>Chào mừng đến với Laravel</h1>
+@endsection
 
+```
