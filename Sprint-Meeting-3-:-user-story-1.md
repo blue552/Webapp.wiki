@@ -4,3 +4,10 @@
 ```
 <h1>{{ fake()->name() }} is loaded</h1>
 ```
+* Nhiều thư viện dùng namespace. Bạn cần khai báo use để gọi class:
+```
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\User;
+```
