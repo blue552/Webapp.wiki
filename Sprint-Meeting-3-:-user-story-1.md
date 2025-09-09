@@ -1,5 +1,4 @@
-#MVC
-* User story 5: Route (Ai sẽ xử lý?)
+# User story 5: Route (Ai sẽ xử lý?)
 - Là nơi định nghĩa URL → khi người dùng gõ vào trình duyệt, sẽ biết thông qua Route phải gọi Controller nào để xử lý.
 - Code ví dụ 👍 
 ```
@@ -9,7 +8,7 @@ Route::get('/products',[ProductController::class,'index'])->name('products.index
 <img width="951" height="63" alt="image" src="https://github.com/user-attachments/assets/b16d98bb-9772-49db-ba3b-5793c44ecf05" />
 
 
-* User story 6: Controller ( Xử lý như thế nào?)
+# User story 6: Controller ( Xử lý như thế nào?)
 - Nhận yêu cầu từ Route, xử lý logic (lấy dữ liệu từ Model nếu cần) rồi gửi dữ liệu cho View.
 - Code ví dụ : 
 ```
@@ -19,7 +18,7 @@ public function index()
         return view('products.index', compact('products'));
     }
 ```
-* User story 7: View (Hiển thị kết quả ra sao?)
+# User story 7: View (Hiển thị kết quả ra sao?)
 - Chỉ là phần hiển thị cho người dùng (HTML, Blade template).
 
 - Code ví dụ 👍 
