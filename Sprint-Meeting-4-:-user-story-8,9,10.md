@@ -16,7 +16,7 @@ php artisan make:model Product -m
 ```
 class Product extends Model
 {
- protected $fillable = [
+        protected $fillable = [
         'name',
         'description',
         'price',
