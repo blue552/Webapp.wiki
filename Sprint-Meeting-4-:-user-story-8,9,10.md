@@ -15,24 +15,68 @@ php artisan make:model Product -m
 <?php
 - Code ví dụ :
 
-``` class Product extends Model
+```bash
+class Product extends Model
 {
         protected $fillable = [
         'name',
         'description',
         'price',
-        'stock',
+        'image',
     ];
 }
 ```
+* Review :
+<img width="1834" height="715" alt="image" src="https://github.com/user-attachments/assets/9bbb5bc0-4968-49a2-ba69-528a46d700f3" />
+
 
 # User story 9: Migration
 * Miêu tả:
+- Để chuyển từ kiểu dữ liệu đối tượng sang sequent trong quản trị cơ sở dữ liệu như SQL, mySQL
 - Migration là tính năng trong Laravel giúp quản lý cấu trúc CSDL (schema) bằng code PHP.
 
 - Giống như "version control" (Git) nhưng cho database, giúp bạn dễ dàng tạo bảng, chỉnh sửa bảng, rollback.
 
 - Lợi ích: làm việc nhóm dễ dàng, đồng bộ database trên nhiều máy.
+* Code: Các câu lệnh tạo bảng
+```
+php artisan make:migration create_users_table
+php artisan migrate
+php artisan migrate:rollback
+```
+- Code ví dụ cho migration sau khi tạo 👍 
+```
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('products', function (Blueprint $table) {
+            $table->id();
+            $table->string('name'); 
+            $table->text('description')->nullable(); 
+            $table->decimal('price', 10, 2); 
+            $table->string('image')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('products');
+    }
+};
+```
+- Sau đó chạy lệnh
+```bash
+php artisan migrate
+```
+
 # User story 10: Eloquent ORM
 * Miêu tả :
 - Eloquent ORM là công cụ trong Laravel giúp làm việc với database bằng Object-Oriented Programming (OOP) thay vì viết SQL thủ công.
