@@ -20,8 +20,7 @@ class Product extends Model
         'price',
         'stock',
     ];
-}
-```
+}```
 # User story 9: Migration
 * Miêu tả:
 - Migration là tính năng trong Laravel giúp quản lý cấu trúc CSDL (schema) bằng code PHP.
