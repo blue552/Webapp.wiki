@@ -14,11 +14,6 @@ php artisan make:model Product -m
 <?php
 - Code ví dụ :
 ```
-namespace App\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-class Product extends Model
 class Product extends Model
 {
         protected $fillable = [
