@@ -14,8 +14,6 @@ php artisan make:model Product -m
 <?php
 - Code ví dụ :
 ```
-<?php
-
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
