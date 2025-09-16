@@ -10,8 +10,8 @@ php artisan make:model Product -m
 ```
 <img width="1544" height="148" alt="image" src="https://github.com/user-attachments/assets/bc8bbaeb-ee62-48ae-9368-17d5a26f8ba0" />
 - Code ví dụ cho Product model : 
-```
-// app/Models/Product.php
+``` 
+app/Models/Product.php
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
