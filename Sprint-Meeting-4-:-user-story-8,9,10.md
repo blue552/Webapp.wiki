@@ -8,13 +8,14 @@
 - Trong Laravel, nếu bạn muốn tạo Model + Migration cùng lúc thì dùng lệnh:
 ```bash
 php artisan make:model Product -m
-
 ```
+
+
 <img width="1544" height="148" alt="image" src="https://github.com/user-attachments/assets/bc8bbaeb-ee62-48ae-9368-17d5a26f8ba0" />
 <?php
 - Code ví dụ :
-```
-class Product extends Model
+
+``` class Product extends Model
 {
         protected $fillable = [
         'name',
@@ -24,6 +25,7 @@ class Product extends Model
     ];
 }
 ```
+
 # User story 9: Migration
 * Miêu tả:
 - Migration là tính năng trong Laravel giúp quản lý cấu trúc CSDL (schema) bằng code PHP.
