@@ -3,8 +3,8 @@
 - Database (Cơ sở dữ liệu) là nơi lưu trữ toàn bộ dữ liệu cho ứng dụng: sản phẩm, người dùng, đơn hàng, giỏ hàng,...  
 - Ta thường thiết kế Model cho mỗi thực thể (entity) như: Product, User, Order, Order_item.  
 - Mỗi model là 1 class, là kiểu một đối tượng. Đối tượng được miêu tả thông qua các biến thành viên và các phương thức hoạt động.  
-
-* Code :  
+- Model giúp bạn tương tác với DB thông qua Eloquent ORM mà không cần viết SQL trực tiếp. ví dụ: Người dùng, tài khoản,...
+* Code : Tạo model Product   
 - Trong Laravel, nếu bạn muốn tạo Model + Migration cùng lúc thì dùng lệnh:
 ```bash
 php artisan make:model Product -m
