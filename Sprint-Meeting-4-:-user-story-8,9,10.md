@@ -84,3 +84,29 @@ php artisan migrate
 - Mỗi bảng trong database sẽ tương ứng với một Model.
 
 - Bạn có thể dùng cú pháp PHP đơn giản để thêm, sửa, xóa, tìm kiếm dữ liệu.
+* Code ( sử dụng key generate, migrate, db:feed)
+- Key - generate:
+```
+PS C:\Users\MY PC\Documents\Php\laravel-projects\myWebShop> php artisan key:generate
+
+   INFO  Application key set successfully.  
+```
+- Migrate
+```
+PS C:\Users\MY PC\Documents\Php\laravel-projects\myWebShop> php artisan migrate
+
+   INFO  Nothing to migrate.
+```
+- Db::seed
+```
+ Product::firstOrCreate(
+            ['name' => 'San pham 1'],
+            ['description' => 'San pham ra mat dau tien', 'price' => 100]
+        );
+```
+```
+
+PS C:\Users\MY PC\Documents\Php\laravel-projects\myWebShop> php artisan db:seed
+
+   INFO  Seeding database.
+```
