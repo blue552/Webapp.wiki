@@ -1,6 +1,13 @@
-User story 11: CRUD
+# User story 11: CRUD
 Create
 Read
 Edit
 Delete
-User story 12: Authencation 
+Hoàn thành phần user story trước
+# User story 12: Authencation 
+- Sử dụng AUTHENTICATION BREEZE
+1. Cài đặt breeze 
+- Use (sử dụng) Composer Install
+```
+composer require laravel/breeze --dev
+```
