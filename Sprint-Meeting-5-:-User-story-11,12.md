@@ -1,8 +1,81 @@
 # User story 11: CRUD
-Create
-Read
-Edit
-Delete
+### Requirement (yêu cầu):
+Understanding the Hyper Text Transfer Protocol (HTTPs)
+* Request
+* Response
+### Introduction
+- Client Server Architecture
+<img width="927" height="597" alt="image" src="https://github.com/user-attachments/assets/f86892a1-4d8a-4fcd-9489-639114ed1ed3" />
+
+
+## Request
+### GET Request
+- Client send a request to receive data
+#### Example: READ method
+* Controller
+```
+public function show($id)
+    {
+        $product = Product::findOrFail($id);
+        return view('products.show',compact('product'));
+        // return view('products.show',['product'->$product]);
+        
+    }
+```
+* Route:
+```
+Route::get('/{id}',[ProductController::class,'show'])->name('show');
+```
+* Example GET Request: Edit
+```
+public function edit($id){
+        $product = Product::findOrFail($id);
+        return view('products.edit',compact('product'));
+    }
+```
+* Route GET Request Edit
+```
+Route::get('/{id}/edit',[ProductController::class,'edit'])->name('edit');
+```
+
+### POST Request
+- Client send a request to post Data
+#### Exaple POST request: store 
+```
+public function store(Request $request)
+    {
+        
+        $request->validate([
+            'name' => 'required|string|max:255',
+            'description' => 'nullable|string',
+            'price' => 'required|numeric|min:0',
+            'stock' => 'required|integer|min:0',
+            'image' => 'nullable|image|mimes:jpeg,png,jpg,gif|max:2048'
+        ]);
+        
+        $data = $request->only(['name', 'description', 'price', 'stock']);
+
+        // Handle image upload
+        if ($request->hasFile('image')) {
+            $image = $request->file('image');
+            $imageName = time() . '_' . $image->getClientOriginalName();
+            $image->move(public_path('images/products'), $imageName);
+            $data['image'] = $imageName;
+        }
+
+        Product::create($data);
+        return redirect()->route('products.index')->with('success', 'Thêm sản phẩm thành công!');
+    }
+```
+***
+#### Route POST Request store
+```
+Route::post('/',[ProductController::class,'store'])->name('store');
+```
+## RESPONSE
+- Server sends a RESPONSE (Code notification and Data) to Client 
+### Example Server Response of 200 OK and Data of GET request
+<img width="1633" height="982" alt="image" src="https://github.com/user-attachments/assets/7c56c463-877e-4318-a0a1-8ab72ab2b005" />
 
 # User story 12: Authencation 
 - Sử dụng AUTHENTICATION BREEZE
