@@ -19,6 +19,9 @@ echo "";
 
 ```
 * Cú pháp chú thích 
+
+***
+
 // Đây là cách chú thích 1 dòng
 
 ***
