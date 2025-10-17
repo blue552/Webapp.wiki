@@ -49,6 +49,8 @@ if ($age >= 18) {
 } else {
     echo "Trẻ em";
 }
+```
+
 - switch-case : 
 ```
 switch (var) {
@@ -61,7 +63,6 @@ switch (var) {
     default:
         // Khối lệnh khi không trùng giá trị nào;
 }
-```
 ```
 ### Vòng lặp 
 - Dùng for
@@ -108,3 +109,7 @@ function sayHello($name) {
     return "Xin chào, $name!";
 }
 ```
+### Vai trò của PHP trong phát triển ứng dụng Web
+- PHP đóng vai trò quan trọng trong phát triển ứng dụng web vì là ngôn ngữ lập trình phía máy chủ (server-side) chuyên dùng để xây dựng các trang web động.
+- PHP cho phép xử lý logic ứng dụng, tương tác với cơ sở dữ liệu để truy xuất và lưu trữ thông tin, quản lý phiên làm việc (session) và cookie, đồng thời tạo ra nội dung HTML động gửi về cho trình duyệt người dùng.
+- Ngoài ra, PHP dễ tích hợp với HTML, JavaScript và các công nghệ web khác, hỗ trợ nhiều framework như Laravel, CodeIgniter giúp tăng tốc độ và hiệu quả phát triển.
