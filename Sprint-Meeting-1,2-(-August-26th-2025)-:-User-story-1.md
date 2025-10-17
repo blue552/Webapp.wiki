@@ -41,7 +41,7 @@ $age = 20;
    - Gán = += *= /=
    - So sánh == != <= >= < >
    - logic %% || !
-* Cấu trúc điều kiện ( if-else)
+### Cấu trúc điều kiện ( if-else)
 ```
 if ($age >= 18) {
     echo "Người lớn";
