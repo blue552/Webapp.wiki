@@ -23,7 +23,7 @@ echo "";
 /*
   Chú thích nhiều dòng
 */
-* Biến
+### Biến
 Bắt đầu bằng ký tự $, không cần khai báo kiểu 
 ```
 $name = "Bao";
@@ -43,7 +43,7 @@ if ($age >= 18) {
     echo "Trẻ em";
 }
 ```
-* Vòng lặp 
+### Vòng lặp 
 - Dùng for
 ```
 for ($i = 0; $i < 5; $i++) {
@@ -66,7 +66,7 @@ foreach ($fruits as $fruit) {
 }
 
 ```
-* Cú pháp hàm
+### Cú pháp hàm
 ```
 function sayHello($name) {
     return "Xin chào, $name!";
