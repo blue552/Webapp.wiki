@@ -41,13 +41,27 @@ $age = 20;
    - Gán = += *= /=
    - So sánh == != <= >= < >
    - logic %% || !
-### Cấu trúc điều kiện ( if-else)
+### Cấu trúc điều kiện
+- ( if-else)
 ```
 if ($age >= 18) {
     echo "Người lớn";
 } else {
     echo "Trẻ em";
 }
+- switch-case : 
+```
+switch (var) {
+    case value1:
+        // Khối lệnh khi biến = val1;
+        break;
+    case value2:
+        // Khối lệnh khi biến = val2;
+        break;
+    default:
+        // Khối lệnh khi không trùng giá trị nào;
+}
+```
 ```
 ### Vòng lặp 
 - Dùng for
@@ -64,6 +78,13 @@ while ($i < 5){
       $i++;
 }
 ```
+- Dùng do - while :
+```
+do {
+     echo "in ra man hinh";
+} while (i>10)
+```
+
 - Dùng foreach( dùng cho mảng)
 ```
 $fruits = ["Táo", "Cam", "Chuối"];
@@ -72,7 +93,16 @@ foreach ($fruits as $fruit) {
 }
 
 ```
-### Cú pháp hàm
+### Cú pháp hàm : 
+- Hàm có thể có hoặc không có tham số
+- Có thể có giá trị trả về (return)
+```
+function tên_hàm(tham_số_1, tham_số_2 = giá_trị_mặc_định, ...) {
+    // Khối lệnh
+    return giá_trị;
+}
+```
+- Ví dụ :
 ```
 function sayHello($name) {
     return "Xin chào, $name!";
