@@ -95,6 +95,7 @@ public function categories()
 ```
 - Kết quả : 
 <img width="1288" height="194" alt="image" src="https://github.com/user-attachments/assets/e55bfa54-f031-4a0d-a6c3-d5105032c827" />
+
 ## Tạo Seeder
 - Code : 
 ```
@@ -131,6 +132,7 @@ php artisan db:seed --class=CategorySeeder
 - Kết quả : 
 <img width="1153" height="71" alt="image" src="https://github.com/user-attachments/assets/df6a8973-29e9-443d-a94b-524a1c27109b" />
 <img width="1172" height="91" alt="image" src="https://github.com/user-attachments/assets/9cf7437d-bdf5-40c6-b0ac-f61bd05a28bb" />
+
 ## Tạo Controller 
 - Code : 
 1. Tạo file Controller : 
@@ -159,6 +161,7 @@ class CategoryController extends Controller
 ```
 - Kết quả  : 
 <img width="1403" height="257" alt="image" src="https://github.com/user-attachments/assets/46614840-40dd-4249-baa0-138b2e1d99e0" />
+
 ## Tạo Routes : 
 - Code : 
 ```
