@@ -86,7 +86,6 @@ public function index()
 </html>
 ```
 - Review 👍 
-<img width="1920" height="1027" alt="image" src="https://github.com/user-attachments/assets/83c31c3b-5df1-44e8-ab97-4e72fd9abebf" />
 Sau khi hoàn thiện : 
 <img width="1920" height="1029" alt="image" src="https://github.com/user-attachments/assets/fcef460e-fce9-4363-9a43-f6381fa2b046" />
 
